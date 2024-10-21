@@ -1,7 +1,3 @@
-Here is a wiki entry based on the provided code:
-
----
-
 ### RssFeedService Class (TwitterAccountsBlazorWebpage.Models)
 
 #### Overview:
