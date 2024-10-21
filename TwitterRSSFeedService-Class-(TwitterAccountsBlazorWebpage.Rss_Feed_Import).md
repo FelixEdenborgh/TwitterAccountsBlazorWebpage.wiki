@@ -1,7 +1,3 @@
-Here is a wiki entry based on the provided code:
-
----
-
 ### TwitterRSSFeedService Class (TwitterAccountsBlazorWebpage.Rss_Feed_Import)
 
 #### Overview:
